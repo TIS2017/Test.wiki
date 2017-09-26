@@ -1,0 +1,11 @@
+'''Testovací projekt'''
+
+členovia tímu: Amálka, Hraško, Maja, Mrkvička
+
+[[Zoznam stretnutí vývojárov]]
+
+Zadanie projektu:
+
+''Zveľadenie rozprávkovej lúky''
+
+Navrhnite a implementujte sadu nástrojov na ochranu lúky pred votrelcami (nasadenie osích hniezd a ovádov). Využite informácie z babičkinho herbáru na zabezpečenie potrebnej potravy a potravinových doplnkov pre nasadené ochranné komponenty lúky.
